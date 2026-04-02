@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+credentials.json
+processed_ids.json
+run_metrics.csv
+support_logs.csv
+support_memory.db
